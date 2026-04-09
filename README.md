@@ -31,6 +31,4 @@ This project is a simple WhatsApp chatbot backend simulation built using Spring 
 
 ### 🖥️ Logs
 ![Logs](screenshots/logs.png)
-```json
-
 
