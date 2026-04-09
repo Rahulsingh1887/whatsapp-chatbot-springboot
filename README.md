@@ -17,18 +17,5 @@ This project is a simple WhatsApp chatbot backend simulation built using Spring 
 - Spring Boot
 - REST API
 
-## 📥 API Example
 
-### Request
-
-## 📸 Screenshots
-
-### 📨 Request
-![Request](screenshots/request.png)
-
-### 📥 Response
-![Response](screenshots/response.png)
-
-### 🖥️ Logs
-![Logs](screenshots/logs.png)
 
